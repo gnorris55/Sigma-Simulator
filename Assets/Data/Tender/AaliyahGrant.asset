@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a8ab979f3711604fa83e8c528eba7b9, type: 3}
+  m_Name: AaliyahGrant
+  m_EditorClassIdentifier: Assembly-CSharp::SigmaSimulator.DatingProfile
+  displayName: Aaliyah Grant
+  age: 25
+  distanceKm: 4
+  job: Marketing
+  bio: 'Two truths and a lie: I''ve met a celebrity, I can do a backflip, I reply
+    within 72 hours.'
+  interests: "Brunch \xB7 Travel \xB7 Pilates"
+  photoColor: {r: 0.5568628, g: 0.36078432, b: 0.78039217, a: 1}
+  pickiness: 35

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a8ab979f3711604fa83e8c528eba7b9, type: 3}
+  m_Name: IsabelMoreno
+  m_EditorClassIdentifier: Assembly-CSharp::SigmaSimulator.DatingProfile
+  displayName: Isabel Moreno
+  age: 30
+  distanceKm: 8
+  job: Lawyer
+  bio: 'Objection: your gym selfie is not a personality.'
+  interests: "Wine \xB7 Tennis \xB7 Documentaries"
+  photoColor: {r: 0.6392157, g: 0.23137255, b: 0.23137255, a: 1}
+  pickiness: 60

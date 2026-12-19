@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a8ab979f3711604fa83e8c528eba7b9, type: 3}
+  m_Name: LenaFischer
+  m_EditorClassIdentifier: Assembly-CSharp::SigmaSimulator.DatingProfile
+  displayName: Lena Fischer
+  age: 28
+  distanceKm: 6
+  job: Software tester
+  bio: I find bugs for a living. Don't be one.
+  interests: "Puzzles \xB7 Cycling \xB7 Synthwave"
+  photoColor: {r: 0.29803923, g: 0.6039216, b: 0.24705882, a: 1}
+  pickiness: 50

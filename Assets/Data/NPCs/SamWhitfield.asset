@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de0a2735d7831e44d84341e786c4e0b9, type: 3}
+  m_Name: SamWhitfield
+  m_EditorClassIdentifier: Assembly-CSharp::SigmaSimulator.NpcDefinition
+  displayName: Sam Whitfield
+  bodyColor: {r: 0.49803922, g: 0.54901963, b: 0.5529412, a: 1}
+  walkSpeed: 1.4
+  idleSeconds: {x: 1, y: 6}
+  conversations:
+  - lines:
+    - Morning. Or afternoon. I work from home, time is a construct.
+  - lines:
+    - I tried mewing for a month. Now my jaw clicks when I say hello.
+    - Hello. See?
